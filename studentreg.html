@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student registration</title>
+    </head>
+    <body>
+        <h1>Student reg</h1>
+        <div>
+            <form action="#" method="POST">
+                <div>
+                    <label for="fname">First name</label><input type="text" id="fname" name="firstname">
+                </div>
+                <div>
+                    <label for="lname">Last name</label><input type="text" id="lname" name="lastname" >
+                </div>
+                <div>
+                    <label for="email">email</label><input type="email" id="email" name="email" >
+                </div>
+                <div>
+                    <label for="gender">Gender</label>
+                    <input type="radio"  name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" name="gender" value="female">
+                    <label for="female">Female</label>
+                </div>
+                <div>
+                    <label for="languages">Spoken languages</label>
+                    <input type="checkbox" name="english" value="English" id="english">
+                    <label for="english">English</label>
+                    <input type="checkbox" name="french" value="French" id="french">
+                    <label for="french">French</label>
+                    <input type="checkbox" name="Kinyarwanda" value="kinya" id="kinya">
+                    <label for="kinya">Kinyarwanda</label>
+                    <input type="checkbox" name="swahili" value="Swahili" id="swahili">
+                    <label for="swahili">Kiswahili</label>
+                    <input type="checkbox" name="Chinese" value="chinese" id="Chinese">
+                    <label for="Chinese">Chinese</label>
+                </div>
+                 <div>
+                    <label for="age"></label> Age<input type="number" name="age" id="age" pattern="[]">
+                    </div>
+                <div>
+                    <label for="dob"></label> Date of Birth<input type="date" name="dob" id="dob">
+                    </div>
+                    <label for="nationality">Nationality</label>
+                    <select name="nationality" id="nationality">
+                        <option value="Rwanda">Rwanda</option>
+                        <option value="Uganda">Uganda</option>
+                        <option value="Tanzania">Tanzania</option>
+                        <option value="Kenya">Kenya</option>
+                        <option value="Burundi">Burundi</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="comment">Commments</label>
+                    <textarea name="comment" id="comment" cols="20" rows="10"></textarea>
+                </div>
+
+            </form>
+
+        </div>
+    </body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page</title>
+    <style>
+        #login{
+        }
+        input{
+            height: 50px;
+            width:500px;
+            padding:2px;
+            margin:5px;
+            font-size:1em;
+            border-radius:10px;
+        }
+        div{
+            width:550px;
+            background-color: aqua;
+            border-radius: 5px;
+        }
+        label{
+            font-size:2em;
+        }
+        input[type=submit]{
+            font-size:1em;
+            padding:5px;
+            margin:5px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div id="login">
+    <h2>authentication </h2>
+    <form action="#" method="GET"><!--POST-->
+        <label for="username">Username</label> <input type="text" name="username" id="username">
+        <label for="pass">password</label><input type="password" name="password" id="pass">
+        <input type="submit" value="authenticate"><!--button>submit</button>-->
+    </form>
+    </div>
+</body>
+</html>

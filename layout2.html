@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+        }
+        #header{
+            width: 100vw;
+            min-height:10vh;
+            background-color: rgb(81,81,164);
+        }
+        #leftsidebar{
+            width: 20%;
+            min-height:80vh;
+            background-color: gray;
+           
+        }
+        #rightsidebar{
+            width: 20%;
+            min-height:80vh;
+            background-color:orange;
+       
+        }
+    
+        
+        #middle{
+            width: 60%;
+            min-height:80vh;
+            background-color: blue;
+         
+        }
+        #footer{
+            width: 100%;
+            min-height:10vh;
+            background-color: rgb(94,174,88);
+       
+        }
+        #container{
+            display:flex;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div id="header">header</div>
+        <div id="container">
+        <div id="leftsidebar">Siderbar</div>
+        <div id="middle">Middle</div>
+         <div id="rightsidebar">Right sidebar</div>
+         
+        </div>
+<div id="footer">Footer</div>
+    </div>
+    
+</body>
+</html>

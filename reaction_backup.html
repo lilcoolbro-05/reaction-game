@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Reaction Game</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+ background-color: #0d0d0d;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #00e9ff;
+}
+
+#box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 250px;
+  height: 110px;
+  border-radius: 20px;
+  border: 3px solid #00e9ff;
+  background: transparent;
+  color: #00e9ff;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 4x;
+  box-shadow: 0 0 10px #00e9ff, inset 0 0 5px #00e9ff;
+  text-shadow: 0 0 5px #00e9ff;
+  transition: all 0.3s ease;
+}
+
+#box:hover {
+   box-shadow: 0 0 20px #00e9ff, inset 0 0 10px #00e9ff;
+  transform: scale(1.05);
+}
+
+#msg {
+  margin-top: 30px;
+  font-size: 18px;
+  text-align: center;
+  text-shadow: 0 0 8px rgba(0, 233, 255, 0.5); 
+}
+
+</style>
+</head>
+<body>
+<div id="box">WAIT</div>
+<p id ="msg">Wait for green to click</p>
+<script>
+const box = document.getElementById("box");
+const msg = document.getElementById("msg");
+ let waiting = false;
+ let ready = false ;
+ let startTime;
+  function startGame(){
+  box.style.background ="red";
+  box.textContent ="Wait";
+  msg.textContent = "..Waiting..";
+  waiting = true;
+  ready = false;
+  
+  let randomTime = Math.floor((Math.random()*3000)+2000);
+   
+   
+   setTimeout(()=>{
+   box.style.background = "aquamarine";
+   box.textContent = "CLICK IT!";
+   msg.textContent = "Click";
+   waiting = false;
+   ready = true; 
+   startTime = Date.now();
+   },randomTime);
+   }
+   
+   box.addEventListener("click", () => {
+   if(waiting){
+   msg.textContent = "U clicked too early";
+   box.style.background ="lightgray"
+   }
+   else if (ready){
+   let reactionTime = Date.now() - startTime;
+   msg.innerHTML = "Your reaction time is "+ reactionTime + "ms <br> !Here we go again!";
+   ready =  false ;
+ setTimeout(startGame, 2000)
+   }
+   });
+   startGame();
+   </script>
+</body>
+</html>2222222
